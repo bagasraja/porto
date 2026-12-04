@@ -28,4 +28,4 @@ Connect this GitHub repository to Cloudflare Pages with these build settings:
 - **Root directory:** `/`
 - **Environment variable:** `NODE_VERSION` = `22.14.0`
 
-After the first deployment, add your domain under the Pages project’s **Custom domains** settings. Pages serves the static export directly; a Cloudflare Tunnel is not required.
+After the first deployment, add your domain under the Pages project’s **Custom domains** settings. Pages serves the static site directly; a Cloudflare Tunnel is not required.
