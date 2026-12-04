@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.impeccable/
+PRODUCT.md
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+npm-debug.log*
+.vercel/
+.wrangler/
+.DS_Store
+Thumbs.db
